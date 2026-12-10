@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">Srikousick — build useful things, thoughtfully</title>
+  <desc id="desc">A dark editorial banner with lime and orange accents, orbit lines, and a small project index.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#22251f" />
+      <stop offset="1" stop-color="#32362c" />
+    </linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#d7f66a" stop-opacity=".2" />
+      <stop offset="1" stop-color="#8c7cf4" stop-opacity=".06" />
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#f4f2eb" stroke-opacity=".055" stroke-width="1" />
+    </pattern>
+  </defs>
+  <rect width="1200" height="360" rx="20" fill="url(#bg)" />
+  <rect width="1200" height="360" rx="20" fill="url(#grid)" />
+  <ellipse cx="985" cy="198" rx="300" ry="178" fill="url(#glow)" />
+  <g fill="none" stroke="#d7f66a" stroke-opacity=".25">
+    <ellipse cx="982" cy="178" rx="212" ry="78" transform="rotate(-20 982 178)" />
+    <ellipse cx="982" cy="178" rx="170" ry="112" transform="rotate(29 982 178)" />
+    <ellipse cx="982" cy="178" rx="242" ry="140" transform="rotate(70 982 178)" />
+  </g>
+  <circle cx="1093" cy="91" r="7" fill="#d7f66a" />
+  <circle cx="850" cy="278" r="5" fill="#ff704b" />
+  <circle cx="1033" cy="253" r="4" fill="#8c7cf4" />
+  <g font-family="Arial, Helvetica, sans-serif">
+    <rect x="72" y="57" width="38" height="38" rx="11" fill="#d7f66a" />
+    <text x="91" y="83" text-anchor="middle" font-size="25" font-weight="800" fill="#252720">s.</text>
+    <text x="124" y="81" font-size="14" font-weight="700" letter-spacing="1.4" fill="#f4f2eb">SRIKOUSICK <tspan fill="#d7f66a">/</tspan> BUILDS</text>
+    <text x="72" y="165" font-size="13" font-weight="500" letter-spacing="3.3" fill="#b9bdad">A WORK IN PROGRESS, BY DESIGN</text>
+    <text x="68" y="235" font-size="62" font-weight="700" letter-spacing="-3.4" fill="#f4f2eb">Build useful things.</text>
+    <text x="68" y="298" font-size="62" font-weight="700" letter-spacing="-3.4" fill="#d7f66a">Make them matter.</text>
+    <text x="1116" y="316" text-anchor="end" font-family="Courier New, monospace" font-size="11" letter-spacing="2" fill="#c1c4b8">IDEAS → BUILDS → LEARNINGS &nbsp; ✳</text>
+  </g>
+  <path d="M73 326H250" stroke="#ff704b" stroke-width="3" stroke-linecap="round" />
+</svg>
+
