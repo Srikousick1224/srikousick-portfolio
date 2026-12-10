@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/cover.svg" alt="Srikousick — build useful things, thoughtfully" width="100%" />
+<img src="https://raw.githubusercontent.com/Srikousick1224/srikousick-portfolio/main/assets/cover.svg" alt="Srikousick — build useful things, thoughtfully" width="100%" />
 
 <br />
 
